@@ -19,4 +19,4 @@
 ### 17、开发工具：MyEclipse2013 UE sublimetext
 ### 18、缓存：Myabtis二级缓存（友情链接）,redis缓存（验证码）,ehcache（权限）
 ### 主要功能，实体表，文章，文章分类，友情链接，点赞关系表，评论，留言。公告，博主信息表。多级评论暂未实现。
-### [预览地址](www.dreamylost.cn)
+### www.dreamylost.cn
